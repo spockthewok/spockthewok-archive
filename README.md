@@ -7,7 +7,7 @@ While I utimately chose to delete my blog, I still believe it contained some use
 Although I have all of my old posts backed up locally, I will only be hosting the ones I deem to be somewhat interesting/amusing here on GitHub &mdash; if there's
 a particular post you're looking for that isn't currently archived, please open an issue to request it be added.
 
-If you're only wanting to know why I nuked everything, see [here](https://i.kym-cdn.com/photos/images/newsfeed/003/228/879/0d5.jpg).
+If you're only wanting to know why I nuked everything, see [here](posts/2026-12-06.md).
 
 ## Navigation
 <details>
